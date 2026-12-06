@@ -1,6 +1,6 @@
 Hi, I'm Lauren. Thanks for being here.
 
-I'm a law student (J.D. expected May 2027, USC Law) with a B.S. in Chemical Engineering from the University of Illinois Urbana-Champaign (UIUC). I'm curious about energy, utility, and IP law, and where engineering and the law meet.
+I'm a law student (J.D. expected May 2027, UofSC Law) with a B.S. in Chemical Engineering from the University of Illinois Urbana-Champaign (UIUC). I'm curious about energy, utility, and IP law, and where engineering and the law meet.
 
 I learn by doing, so on here you'll find side projects that live somewhere between professional development and genuine obsession. I build them in short bursts around law school and bar prep.
 
