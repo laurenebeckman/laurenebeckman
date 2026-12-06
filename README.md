@@ -1,18 +1,33 @@
-Hi, I'm @laurenebeckman 👋 thanks for being here!
+Hi, I'm Lauren. Thanks for being here.
 
-✨ ChemE + law student curious about energy, tech, IP, and where they intersect.
+I'm a law student (J.D. expected May 2027, USC Law) with a B.S. in Chemical Engineering from the University of Illinois Urbana-Champaign (UIUC). I'm curious about energy, utility, and IP law, and where engineering and the law meet.
 
-🚀 I learn by doing, so on here you'll find side projects that live somewhere between 
-   professional development and genuine obsession.
+I learn by doing, so on here you'll find side projects that live somewhere between professional development and genuine obsession. I build them in short bursts around law school and bar prep.
 
-🌐 Currently: building [laurenebeckman.com](https://laurenebeckman.com),
-   a home for my writing, recipes, and photography.
+## What I'm building
 
-🤖 Also tinkering: an IP law X posting assistant (coming soon)
+### [ChronoMap](https://chronomap-virid.vercel.app)
 
-📬 Always happy to connect with curious people. find me on LinkedIn or X!
+A free research map. It overlays OpenHistoricalMap and historical empire plates on a modern basemap. Scrub year by year, inspect features, take notes, and copy Chicago or MLA citations with a permalink.
 
-<!---
-laurenebeckman/laurenbeckman is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Built with Grok's app builder (TanStack, MapLibre, Vite, on Vercel). The Year brief calls the Grok API (`grok-4.5`).
+
+### RoadMap
+
+A Flutter app: "Reddit for map routes." Alternative driving routes from Google Directions, ranked by community votes and travel time, with up and down votes on the map.
+
+In progress. Phase 1 is a local MVP. Places autocomplete and a shared backend are next.
+
+## Interests
+
+- Energy, utility, and IP law
+- Chemical engineering
+- Maps and research tools
+
+## Links
+
+- [laurenebeckman.com](https://laurenebeckman.com/), a home for my writing, recipes, and photography
+- [X (@laurenebeckman)](https://x.com/laurenebeckman)
+- [LinkedIn](https://www.linkedin.com/in/laurenebeckman/)
+
+Always happy to connect with curious people.
