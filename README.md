@@ -18,6 +18,12 @@ A Flutter app: "Reddit for map routes." Alternative driving routes from Google D
 
 In progress. Phase 1 is a local MVP. Places autocomplete and a shared backend are next.
 
+### IP law X thread bot
+
+A Python bot for recent IP law news. It reads feeds such as Patently-O and TTABlog, scores stories for relevance, and drafts an X thread for people interested in the area or just curious.
+
+In progress. A weekly GitHub Actions job (Mondays) produces a draft for review. Live posting stays off until I turn it on.
+
 ## Interests
 
 - Energy, utility, and IP law
